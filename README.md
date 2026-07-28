@@ -1,7 +1,7 @@
 Hi 👋 My name is Melvin Rodriguez
 =========================================================================================================================================
 
-Backend Developer
+  Developer
 ------------------
 
 Systems Engineer with solid academic training and a strong focus on backend software development. I bring an analytical, results-driven mindset and the ability to manage my own technical growth while solving problems in a structured and efficient way.
